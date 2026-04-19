@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Campus Complaint System</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<style>
+
+/* GLOBAL */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLES BACKGROUND */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-4;
+}
+
+/* FLOATING GRID */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-image:
+linear-gradient(rgba(128,0,255,0.2) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,128,0,0.2) 1px, transparent 1px);
+background-size:50px 50px;
+animation:gridMove 20s linear infinite;
+z-index:-3;
+}
+
+@keyframes gridMove{
+0%{transform:translateY(0);}
+100%{transform:translateY(-200px);}
+}
+
+/* 3D BACKGROUND */
+
+.background3d{
+position:fixed;
+width:100%;
+height:100%;
+perspective:1000px;
+z-index:-2;
+overflow:hidden;
+}
+
+/* FLOATING SHAPES */
+
+.shape{
+position:absolute;
+border-radius:50%;
+filter:blur(50px);
+animation:float3d 15s infinite ease-in-out;
+}
+
+.shape1{
+width:300px;
+height:300px;
+background:linear-gradient(45deg,#6a11cb,#ff9800);
+top:10%;
+left:15%;
+}
+
+.shape2{
+width:250px;
+height:250px;
+background:linear-gradient(45deg,#ff9800,#6a11cb);
+bottom:10%;
+right:10%;
+animation-duration:18s;
+}
+
+.shape3{
+width:200px;
+height:200px;
+background:#6a11cb;
+top:60%;
+left:5%;
+animation-duration:20s;
+}
+
+@keyframes float3d{
+
+0%{
+transform:translateY(0) rotateY(0deg) rotateX(0deg);
+}
+
+50%{
+transform:translateY(-40px) rotateY(180deg) rotateX(

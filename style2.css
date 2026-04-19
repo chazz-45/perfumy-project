@@ -1,0 +1,111 @@
+nav{
+    background-color: black;
+    color: white;
+ 
+text-align: center;
+}
+h1{
+    
+    display: block;
+    padding-top: 15px;
+}
+
+li{
+    color: grey;
+    cursor: pointer;
+    
+}
+li:hover{
+    color: purple;
+}
+ul,li{
+        
+    display: inline-block;
+      padding: 5px;
+}
+.box{
+    border-color:black;
+    border-width: 2px;
+    border-style: solid;
+    width: 290px;
+    display: inline-block;
+    background-color: black;
+    color: white;
+text-align: center;
+}
+
+h2{
+    background-color: purple;
+    color: black;
+display: inline;
+    padding: 10px;
+    
+}
+.box:hover{
+    background-color: purple;
+    color: black;
+}
+h3{
+      background-color: purple;
+    color: black;
+   display: inline;
+    padding: 8px;
+    
+}
+.cakes{
+text-align: center;
+}
+.button{
+    background-color: black;
+    color: purple;
+    padding: 5px;
+    text-align: center;
+    display: inline-block;
+}
+.button:hover{
+    background-color: purple;
+    color: black;
+    
+}
+h4{
+    background-color: purple;
+    color: black;
+    padding: 5px;
+    display: inline;
+}
+span{
+    background-color: black;
+    color: white;
+    display: inline;
+    padding: 4px;
+}
+.contact{ 
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.titlebar{
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.container{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+}
+.container div{
+    h2{
+        color: black;
+        background-color: purple;
+        display: inline;
+        padding: 2px;
+    }
+    width: 150px;
+    color: purple;
+}
+.ImageGallery{
+   background-color: black;
+}
